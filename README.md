@@ -26,6 +26,7 @@ Each script in `traps/` reproduces one real failure mode side-by-side with the m
 
 Want to test your own backtest intuition in 60 seconds without cloning anything?
 - **Free Interactive Python Labs**: https://autonomousaitrading.com/labs?src=github
+- **Discord Community**: https://discord.gg/vBPWyzpuQ
 ## Full Architecture Manual
 
 These 5 traps are excerpted from **Edition 2** of *Autonomous AI Trading Systems: A Multi-Platform Blueprint for Building Your Own Trading System* by **Joseph G. Marsh Jr.** (16 chapters across stocks, options, crypto, perpetual futures, and prediction markets — plus a 4-chapter workshop, *Make AI Your Engineering Team*):
