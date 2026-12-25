@@ -22,16 +22,18 @@ Each script in `traps/` reproduces one real failure mode side-by-side with the m
 | 04 | [`trap_04_candle_that_lied.py`](traps/trap_04_candle_that_lied.py) | Green 1-minute OHLCV bar hits stop-loss *before* rallying to take-profit; bar backtest books `+3.0` instead of `-2.0` | Conservative stop-first intra-bar ordering + tick replay |
 | 05 | [`trap_05_stale_agent_overwrite.py`](traps/trap_05_stale_agent_overwrite.py) | Agent B writes a formatting edit from stale `v1` and silently reverts Agent A's `v2` risk cap | Preimage SHA-256 compare-and-swap (lease lock) |
 
-## Try the Interactive Browser Puzzles
+## Try the Interactive Browser Puzzles & Free Guides
 
-Want to test your own backtest intuition in 60 seconds without cloning anything?
+Want to test your own backtest intuition in 60 seconds without cloning anything — or read the full engineering teardowns?
 - **Free Interactive Python Labs**: https://autonomousaitrading.com/labs?src=github
-- **Discord Community**: https://discord.gg/vBPWyzpuQ
-- **Free Agensi Skill (Agent-Ready)**: https://www.agensi.io/skills/trading-bot-bug-bench
+- **Technical Guides & Silent-Bug Teardowns**: https://autonomousaitrading.com/guides
+- **Pro AI Agent Skills for Claude Code, Cursor & Codex**: https://autonomousaitrading.com/skills
+- **Agensi.io Creator Storefront (Free Skill + $79 Pro Pack)**: https://www.agensi.io/creators/joe-marsh
 
 ## Full Architecture Manual
 
-These 5 traps are excerpted from **Edition 2** of *Autonomous AI Trading Systems: A Multi-Platform Blueprint for Building Your Own Trading System* by **Joseph G. Marsh Jr.** (16 chapters across stocks, options, crypto, perpetual futures, and prediction markets — plus a 4-chapter workshop, *Make AI Your Engineering Team*):
+These 5 traps are excerpted from **Edition 2** of *Autonomous AI Trading Systems: A Multi-Platform Blueprint for Building Your Own Trading System* by **Joe Marsh** (16 chapters across stocks, options, crypto, perpetual futures, and prediction markets — plus a 4-chapter workshop, *Make AI Your Engineering Team*):
+- **Builder Edition Portal + 4 Pro AI Agent Skills ($49.99)**: https://autonomousaitrading.com/#pricing
 - **Amazon Kindle Edition 2 ($9.99)**: https://www.amazon.com/dp/B0HTKHZD5C
 
 ## License
